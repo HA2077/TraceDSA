@@ -135,17 +135,6 @@ tdsa
 
 Tests all 9 binaries by sending commands and verifying response prefixes:
 
-```bash
-cd tracedsa && python3 test_all_interactive.py
-```
-
-Each test:
-1. Spawns the binary
-2. Checks for `READY`
-3. Sends a sequence of commands
-4. Verifies each response starts with `OK` or `ERROR`
-5. Sends `EXIT` and expects `BYE`
-
 ### Manual binary testing
 
 Test a single binary directly:

@@ -118,15 +118,11 @@ READY                          ← printed on startup
    ```bash
    make && ./main
    ```
-4. Verify the Python bridge tests pass:
-   ```bash
-   python3 tracedsa/test_all_interactive.py
-   ```
-5. Verify the TUI launches without errors:
+4. Verify the TUI launches without errors:
    ```bash
    cd tracedsa && python -m tracedsa
    ```
-6. Open a pull request with a clear description of what changed and why.
+5. Open a pull request with a clear description of what changed and why.
 
 ---
 
