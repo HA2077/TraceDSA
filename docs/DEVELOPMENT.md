@@ -121,7 +121,7 @@ make          # Builds and runs the test runner (TestingModules.cpp)
 
 ```bash
 # From repo root
-cd tracedsa && python -m tracedsa
+python3 -m tracedsa  # python -m tracedsa (Windows)
 
 # Or after pip install
 tdsa

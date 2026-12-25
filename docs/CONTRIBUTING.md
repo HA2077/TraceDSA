@@ -120,7 +120,7 @@ READY                          ← printed on startup
    ```
 4. Verify the TUI launches without errors:
    ```bash
-   cd tracedsa && python -m tracedsa
+   python3 -m tracedsa  # python -m tracedsa (Windows)
    ```
 5. Open a pull request with a clear description of what changed and why.
 
