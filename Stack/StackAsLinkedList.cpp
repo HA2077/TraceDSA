@@ -59,6 +59,7 @@ void StackAsLinkedList::clear(){
         delete temp;
     }
     head = nullptr;
+    top = -1;
     stacksize = 0;
 }
 

@@ -15,6 +15,9 @@ private:
     int listSize = 0;
 public:
     LinkedList();
+    ~LinkedList() { clear(); }
+    LinkedList(const LinkedList&) = delete;
+    LinkedList& operator=(const LinkedList&) = delete;
     void insertAthestart(int value);
     void insertAtTheEnd(int value);
     void deleteAtTheStart();

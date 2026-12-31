@@ -15,6 +15,9 @@ private:
     int listSize = 0;
 public:
     QueueAsLinkedList();
+    ~QueueAsLinkedList() { clear(); }
+    QueueAsLinkedList(const QueueAsLinkedList&) = delete;
+    QueueAsLinkedList& operator=(const QueueAsLinkedList&) = delete;
     void Enqueue(int value);
     void Dequeue();
     void clear();

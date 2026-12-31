@@ -17,6 +17,9 @@ private:
     int listSize = 0;
 public:
     DoublyLinkedList();
+    ~DoublyLinkedList() { clear(); }
+    DoublyLinkedList(const DoublyLinkedList&) = delete;
+    DoublyLinkedList& operator=(const DoublyLinkedList&) = delete;
     void insertAtTheStart(int value);
     void insertAtTheEnd(int value);
     void deleteAtTheStart();

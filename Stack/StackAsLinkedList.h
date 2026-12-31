@@ -15,6 +15,10 @@ private:
     int top = -1;
     int stacksize = 0;
 public:
+    StackAsLinkedList() = default;
+    ~StackAsLinkedList() { clear(); }
+    StackAsLinkedList(const StackAsLinkedList&) = delete;
+    StackAsLinkedList& operator=(const StackAsLinkedList&) = delete;
     void push(int value);
     void pop();
     int peek();
