@@ -18,6 +18,8 @@ public:
     ArrayList();
     ArrayList(int initialCapacity);
     ~ArrayList();
+    ArrayList(const ArrayList&) = delete;
+    ArrayList& operator=(const ArrayList&) = delete;
     
     // Core methods
     void add(const T& element);

@@ -1,4 +1,15 @@
 #include "ArrayList.h"
+#include <limits>
+
+namespace {
+int growCapacity(int capacity) {
+    if (capacity == 0)
+        return 1;
+    if (capacity > std::numeric_limits<int>::max() / 2)
+        throw std::length_error("ArrayList capacity overflow");
+    return capacity * 2;
+}
+}
 
 /*
 MADE BY: HA
@@ -64,8 +75,7 @@ template <typename T>
 void ArrayList<T>::add(const T& element) {
     // Resize if needed (when size equals capacity)
     if (size >= capacity){
-        int newCapacity = (capacity == 0) ? 1 : capacity * 2;
-        resize(newCapacity);
+        resize(growCapacity(capacity));
     }
     
     data[size] = element;
@@ -79,8 +89,7 @@ void ArrayList<T>::add(int index, const T& element){
     
     // Resize if needed
     if (size >= capacity){
-        int newCapacity = (capacity == 0) ? 1 : capacity * 2;
-        resize(newCapacity);
+        resize(growCapacity(capacity));
     }
     
     // Shift elements to the right
