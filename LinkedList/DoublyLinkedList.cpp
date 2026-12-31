@@ -131,7 +131,7 @@ void DoublyLinkedList::clear(){
     listSize = 0;
 }
 
-std::string DoublyLinkedList::toString(){
+std::string DoublyLinkedList::toString() const {
     if (head == nullptr){
         return "Doubly Linked List: [empty]";
     }

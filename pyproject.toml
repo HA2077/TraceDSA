@@ -4,8 +4,8 @@ build-backend = "hatchling.build"
 
 [project]
 name = "tracedsa"
-version = "1.0.3"
-description = "Visualize Data Structures in real time — Python TUI + C++ backend"
+version = "1.0.4"
+description = "Visualize Data Structures in real time with a Python TUI and a C++ backend"
 readme = "README.md"
 requires-python = ">=3.10"
 license = { text = "MIT" }

@@ -27,6 +27,8 @@ private:
 public:
     BST();
     ~BST();
+    BST(const BST&) = delete;
+    BST& operator=(const BST&) = delete;
     
     // Public methods
     void insert(int value);

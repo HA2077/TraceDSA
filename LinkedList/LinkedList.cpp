@@ -105,7 +105,7 @@ void LinkedList::clear(){
     listSize = 0;
 }
 
-std::string LinkedList::toString(){
+std::string LinkedList::toString() const {
     if (head == nullptr){
         return "List: [empty]";
     }

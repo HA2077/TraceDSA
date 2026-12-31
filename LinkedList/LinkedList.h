@@ -24,7 +24,7 @@ public:
     void deleteAtTheEnd();
     void deletewithval(int value);
     void clear();
-    std::string toString();
+    std::string toString() const;
 };
 
 #endif // LINKEDLIST_H

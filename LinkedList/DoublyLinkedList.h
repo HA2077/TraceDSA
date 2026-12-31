@@ -26,7 +26,7 @@ public:
     void deleteAtTheEnd();
     void deleteWithVal(int value);
     void clear();
-    std::string toString();
+    std::string toString() const;
 };
 
 #endif // DOUBLYLINKEDLIST_H

@@ -21,7 +21,7 @@ public:
     void Enqueue(int value);
     void Dequeue();
     void clear();
-    std::string toString();
+    std::string toString() const;
 };
 
 #endif // QUEUEASLINKEDLIST_H

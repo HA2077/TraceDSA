@@ -52,7 +52,7 @@ void QueueAsLinkedList::clear(){
     listSize = 0;
 }
 
-std::string QueueAsLinkedList::toString(){
+std::string QueueAsLinkedList::toString() const {
     if (head == nullptr){
         return "Queue: [empty]";
     }

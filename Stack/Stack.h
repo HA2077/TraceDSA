@@ -16,7 +16,7 @@ public:
     void pop();
     int peek();
     void clear();
-    std::string toString();
+    std::string toString() const;
 };
 
 #endif // STACK_H

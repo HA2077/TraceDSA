@@ -63,7 +63,7 @@ void StackAsLinkedList::clear(){
     stacksize = 0;
 }
 
-std::string StackAsLinkedList::toString(){
+std::string StackAsLinkedList::toString() const {
     if (head == nullptr){
         return "Stack: [empty]";
     }

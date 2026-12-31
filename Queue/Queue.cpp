@@ -26,7 +26,7 @@ void Queue::clear(){
     }
 }
 
-std::string Queue::toString(){
+std::string Queue::toString() const {
     if (Queuearr.getSize() == 0){
         return "Queue: [empty]";
     }

@@ -42,7 +42,7 @@ void Stack::clear(){
     stacksize = 0;
 }
 
-std::string Stack::toString(){
+std::string Stack::toString() const {
     if (stacksize == 0)
         return "Stack: [empty]";
     

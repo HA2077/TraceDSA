@@ -35,7 +35,7 @@ void CircularQueue::clear(){
     }
 }
 
-std::string CircularQueue::toString(){
+std::string CircularQueue::toString() const {
     if (Qsize == 0){
         return "Queue: [empty]";
     }
