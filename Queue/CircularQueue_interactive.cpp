@@ -18,10 +18,12 @@ int main() {
         if (cmd == "ENQUEUE") {
             int val;
             if (iss >> val) {
-                // Check if full before enqueueing
-                // Since we can't access private members directly, we'll try and see
-                cq.Enqueue(val);
-                cout << "OK " << cq.toString() << endl;
+                try {
+                    cq.Enqueue(val);
+                    cout << "OK " << cq.toString() << endl;
+                } catch (const exception& e) {
+                    cout << "ERROR " << e.what() << endl;
+                }
             } else {
                 cout << "ERROR Invalid value" << endl;
             }

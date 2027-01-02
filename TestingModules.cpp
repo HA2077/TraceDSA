@@ -165,8 +165,11 @@ int main(){
          cout << "Enqueued " << i << " to circular queue" << endl;
      }
      cout << "Queue is now full (10/10)" << endl;
-     cq2.Enqueue(100); // No-op (full)
-     cout << "Tried to enqueue 100 (full queue, no-op)" << endl;
+     try {
+         cq2.Enqueue(100);
+     } catch (const std::overflow_error& e) {
+         cout << "Caught expected error: " << e.what() << endl;
+     }
 
      // ==================== SINGLY LINKED LIST ====================
      cout << "\n\n=== TESTING SINGLY LINKED LIST ===" << endl;

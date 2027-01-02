@@ -12,7 +12,7 @@ This module implements the Queue (INT NUMBERS ONLY) DS using a arrays (array of 
 
 void CircularQueue::Enqueue(int value){
     if (Qsize == 10){
-        return;
+        throw std::overflow_error("Queue is full");
     }
     int insertpos = (Front + Qsize) % 10;
     Queuearr[insertpos] = value;
