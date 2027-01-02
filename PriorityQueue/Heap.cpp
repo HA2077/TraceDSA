@@ -84,6 +84,24 @@ void Heap::maxHeapifyDown(int index) {
 
 Heap::Heap() {}
 
+void Heap::rebuildHeap(){
+    for (int i = heap.getSize() / 2 - 1; i >= 0; --i){
+        if (maxMode)
+            maxHeapifyDown(i);
+        else
+            heapifyDown(i);
+    }
+}
+
+void Heap::toggleMode(){
+    maxMode = !maxMode;
+    rebuildHeap();
+}
+
+bool Heap::isMaxMode() const {
+    return maxMode;
+}
+
 void Heap::enqueue(int value){
     heap.add(value);
     heapifyUp(heap.getSize() - 1);

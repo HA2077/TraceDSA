@@ -8,12 +8,14 @@
 class Heap{
 private:
     ArrayList<int> heap;
+    bool maxMode = false;
     
     void swapValues(int index1, int index2);
     void heapifyUp(int index); 
     void heapifyDown(int index); // For Min-Heap
     void maxHeapifyUp(int index);  
     void maxHeapifyDown(int index); // For Max-Heap
+    void rebuildHeap();
 
 public:
     Heap();
@@ -31,6 +33,8 @@ public:
     bool isEmpty() const;
     int getSize() const;
     void clear();
+    void toggleMode();
+    bool isMaxMode() const;
 };
 
 #endif // HEAP_H

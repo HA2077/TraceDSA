@@ -6,6 +6,9 @@ using namespace std;
 
 int main() {
     Heap heap;
+    auto stateString = [&heap]() {
+        return heap.isMaxMode() ? heap.toStringMaxHeap() : heap.toStringMinHeap();
+    };
     cout << "READY" << endl;
     cout.flush();
     
@@ -87,14 +90,18 @@ int main() {
             cout << "OK Size: " << heap.getSize() << endl;
             cout.flush();
         }
+        else if (cmd == "TOGGLE") {
+            heap.toggleMode();
+            cout << "OK " << stateString() << endl;
+            cout.flush();
+        }
         else if (cmd == "CLEAR") {
             heap.clear();
-            cout << "OK " << heap.toStringMinHeap() << endl;
+            cout << "OK " << stateString() << endl;
             cout.flush();
         }
         else if (cmd == "PRINT") {
-            // Default print min heap
-            cout << "OK " << heap.toStringMinHeap() << endl;
+            cout << "OK " << stateString() << endl;
             cout.flush();
         }
         else if (cmd == "EXIT") {

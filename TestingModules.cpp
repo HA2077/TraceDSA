@@ -373,6 +373,16 @@ int main(){
     cout << pq.toStringMinHeap() << endl;
     pq.clear();
     cout << "Is empty after clear: " << (pq.isEmpty() ? "true" : "false") << endl;
+
+    cout << "\n--- Testing Mode Toggle ---" << endl;
+    for (int value : values) {
+        pq.enqueue(value);
+    }
+    pq.toggleMode();
+    cout << "After toggle: " << pq.toStringMaxHeap() << endl;
+    cout << "Peek (max): " << pq.peekMax() << endl;
+    pq.toggleMode();
+    cout << "After toggle back: " << pq.toStringMinHeap() << endl;
     
     cout << "\n\n===============================================" << endl;
     cout << "       ALL TESTS COMPLETED SUCCESSFULLY      " << endl;
