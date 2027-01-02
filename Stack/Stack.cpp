@@ -13,43 +13,34 @@ This module implements the Stack (INT NUMBERS ONLY) DS using a ArrayList the cla
 
 void Stack::push(int value){
     stack.add(value);
-    top = value;
-    stacksize++;
 }
 
 void Stack::pop(){
-    if (stacksize == 0)
+    if (stack.isEmpty())
         throw std::underflow_error("Cannot pop from empty stack");
 
-    stack.remove(stacksize - 1);
-    stacksize--;
-
-    if(stacksize > 0)
-        top = stack.get(stacksize - 1);
-    else
-        top = -1;
+    stack.remove(stack.getSize() - 1);
 }
 
 int Stack::peek(){
-    if (stacksize == 0)
+    if (stack.isEmpty())
         throw std::underflow_error("Cannot peek from empty stack");
-    return top;
+    return stack.get(stack.getSize() - 1);
 }
 
 void Stack::clear(){
     stack.clear();
-    top = -1;
-    stacksize = 0;
 }
 
 std::string Stack::toString() const {
-    if (stacksize == 0)
+    int size = stack.getSize();
+    if (size == 0)
         return "Stack: [empty]";
     
     std::string result = "Stack: [";
-    for (int i = 0;i < stacksize;++i){
+    for (int i = 0;i < size;++i){
         result += std::to_string(stack.get(i));
-        if (i < stacksize - 1)
+        if (i < size - 1)
             result += " ";
     }
     result += "]";

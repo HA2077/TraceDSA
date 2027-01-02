@@ -9,9 +9,6 @@ class Stack{
 private:
     ArrayList<int> stack;
 public:
-    int top;
-    int stacksize = 0;
-
     void push(int value);
     void pop();
     int peek();
