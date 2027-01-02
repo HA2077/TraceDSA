@@ -61,7 +61,7 @@ class TraceWindow(Screen):
         "INSERT", "INSERT_START", "INSERT_END",
         "DELETE_START", "DELETE_END", "DELETE_VAL",
         "ENQUEUE_MIN", "DEQUEUE_MIN", "ENQUEUE_MAX", "DEQUEUE_MAX",
-        "PRINT", "PRINT_MIN", "PRINT_MAX", "CLEAR",
+        "PRINT", "PRINT_MIN", "PRINT_MAX", "CLEAR", "TOGGLE",
     }
 
     MODULE_CONFIGS = {
@@ -351,10 +351,8 @@ class TraceWindow(Screen):
 
     def _toggle_heap_mode(self) -> None:
         self._heap_mode = "max" if self._heap_mode == "min" else "min"
-        if self.ascii_widget and hasattr(self.ascii_widget, "heap_type"):
-            self.ascii_widget.heap_type = self._heap_mode
         self.log_widget.add_entry(f"Switched to {self._heap_mode.upper()}-Heap mode")
-        self._execute_command(f"PRINT_{self._heap_mode.upper()}")
+        self._execute_command("TOGGLE")
 
     def _execute_command(self, command: str) -> None:
         if not command:
